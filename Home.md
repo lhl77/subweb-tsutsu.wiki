@@ -1,1 +1,1 @@
-Welcome to the subweb-tsutsu wiki!
+つつの订阅转换——基础教程：[点我](https://github.com/lhl77/subweb-tsutsu/wiki/%E3%81%A4%E3%81%A4%E3%81%AE%E8%AE%A2%E9%98%85%E8%BD%AC%E6%8D%A2%E2%80%94%E2%80%94%E4%BF%9D%E5%A7%86%E7%BA%A7%E5%9F%BA%E7%A1%80%E6%95%99%E7%A8%8B)
